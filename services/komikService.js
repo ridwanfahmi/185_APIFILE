@@ -1,7 +1,7 @@
 async function createKomik(database, komikData) {
     const { judul, deskripsi, penulis, imageType, imageName, imageData } = komikData;
 
-    if (!title || !description || !author) {
+    if (!judul || !deskripsi || !penulis) {
         throw new Error('judul, deskripsi, dan penulis wajib diisi');
     }
 
